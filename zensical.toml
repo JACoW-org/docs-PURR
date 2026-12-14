@@ -1,0 +1,52 @@
+
+[project]
+site_name = "JACoW - CAT - PURR"
+site_author = "Ivan Andrian"
+repo_name = "jacow-org/docs-purr"
+site_url = "https://purr-docs.jacow.org"
+repo_url = "https://github.com/jacow-org/docs-purr"
+extra_css = [
+  "stylesheets/open_in_new_tab.css",
+]
+extra_javascript = [
+  "javascripts/open_in_new_tab.js",
+]
+
+nav = [
+  { "Introduction" = "index.md" },
+  { "Functionalities" = [
+    { "Connection to MEOW" = "Functionalities/connection.md" },
+    { "Status and Settings" = "Functionalities/statusAndSettings.md" },
+    { "Abstract Booklet generation" = "Functionalities/abstractBooklet.md" },
+    { "Papers Check" = "Functionalities/papersCheck.md" },
+    { "Final Proceedings generation" = "Functionalities/finalProceedings.md" },
+  ] },
+]
+
+[project.theme]
+variant = "classic"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "green"
+toggle.icon = "material/brightness-7"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "green"
+toggle.icon = "material/brightness-4"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+admonition = {}
+#attr_list = {}
+
+[project.plugins.privacy]
+
+[project.plugins.search]
+
+[project.plugins.git-revision-date-localized]
+type = "datetime"
